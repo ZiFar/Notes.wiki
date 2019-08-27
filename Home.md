@@ -1,4 +1,3 @@
 Welcome to the Notes wiki!
-1. 
-***
-# ## ### 
+
+Some summarize, some opinion and some question.
