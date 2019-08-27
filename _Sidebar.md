@@ -1,1 +1,0 @@
-_**Inside The C++ Object Model**_
